@@ -1,4 +1,5 @@
 Welcome to the skits wiki!
 
+[[python-study]]
 
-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
+[[secrets]]
