@@ -1,0 +1,11 @@
+h1. 준비
+
+* VM NAT->bridge 모드
+* VM network IP address 확인
+* ssh 접속
+** "https://www.netsarang.com/ko/xshell/":https://www.netsarang.com/ko/xshell/
+* vi
+
+
+
+ 
