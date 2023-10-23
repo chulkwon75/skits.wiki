@@ -1,6 +1,6 @@
 Welcome to the skits wiki!
 
-[[python-study]]
+[[textile-study]]
 
 [[database]]
 
