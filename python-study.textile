@@ -7,8 +7,15 @@ h1. 준비
 *** win: "https://www.netsarang.com/ko/xshell/":https://www.netsarang.com/ko/xshell/
 *** mac: terminal -> ssh (??)
 
-* 파이썬 기초 문법 따라 해보기
-** vi
+* 파이썬 기초 문법 따라 해보기 (p.25)
+** 사칙연산
+** 변수에 문자 대입하고 출력하기
+** 조건문
+** 반복문 (for)
+** 반복문 (while)
+** 함수
+** vi ("https://danielit.tistory.com/15":https://danielit.tistory.com/15)
+
 
 
 
