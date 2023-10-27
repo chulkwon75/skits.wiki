@@ -16,6 +16,16 @@ h1. 준비
 ** 함수
 ** vi ("https://danielit.tistory.com/15":https://danielit.tistory.com/15)
 
+h1. 참고
+
+h2. python 활용
+
+* streamlit
+** 검은 화면에 text 말고 예쁘고 멋있는 그림으로!
+** "https://zzsza.github.io/mlops/2021/02/07/python-streamlit-dashboard/":https://zzsza.github.io/mlops/2021/02/07/python-streamlit-dashboard/
+** "https://github.com/MarcSkovMadsen/awesome-streamlit":https://github.com/MarcSkovMadsen/awesome-streamlit
+** "https://streamlit.io/":https://streamlit.io/   "https://docs.streamlit.io/":https://docs.streamlit.io/
+
 
 
 
