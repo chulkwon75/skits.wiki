@@ -7,7 +7,7 @@ h1. 준비
 ** "https://www.virtualbox.org/":https://www.virtualbox.org
 ** "https://ubuntu.com/download/server":https://ubuntu.com/download/server
 ** VM NAT->bridge 모드
-** VM network IP address 확인
+** VM network IP address 확인: "ip addr"
 ** ssh 접속
 *** win: "https://www.netsarang.com/ko/xshell/":https://www.netsarang.com/ko/xshell/
 *** mac: terminal -> ssh (??)
