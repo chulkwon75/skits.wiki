@@ -21,6 +21,34 @@ h1. 준비
 ** 함수
 ** vi ("https://danielit.tistory.com/15":https://danielit.tistory.com/15)
 
+h1. 기초
+
+h2. 자료형
+
+* "https://wikidocs.net/11":https://wikidocs.net/11
+
+* 연습 문제
+<pre>
+~$ ./sum.py [ARG1] [ARG2]
+~$ ./sum.py [ARG1] [ARG2] ... [ARGn]
+~$ ./sum.py 
+숫자 혹은 "=" 을 입력하세요: 10
+숫자 혹은 "=" 을 입력하세요: 2
+숫자 혹은 "=" 을 입력하세요: =
+--------------------------------
+함계는 12 입니다.
+</pre>
+
+h2. 제어문 
+
+* "https://wikidocs.net/19":https://wikidocs.net/19
+
+
+h2. 함수
+
+* "https://wikidocs.net/23":https://wikidocs.net/23
+
+
 h1. 참고
 
 h2. python 활용
