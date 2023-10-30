@@ -27,7 +27,7 @@ h2. 자료형
 
 * "https://wikidocs.net/11":https://wikidocs.net/11
 
-* object, dir(a)
+* object, type(), dir()
 
 * 연습 문제
 <pre>
