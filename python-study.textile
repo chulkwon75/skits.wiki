@@ -61,6 +61,12 @@ h2. python 활용
 ** "https://github.com/MarcSkovMadsen/awesome-streamlit":https://github.com/MarcSkovMadsen/awesome-streamlit
 ** "https://streamlit.io/":https://streamlit.io/   "https://docs.streamlit.io/":https://docs.streamlit.io/
 
+h2. aws
+
+* "https://aws.amazon.com/ko/":https://aws.amazon.com/ko/
+* chulkwon75.20231030@gmail.com
+
+
 
 
 
