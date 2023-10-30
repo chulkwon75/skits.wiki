@@ -27,6 +27,8 @@ h2. 자료형
 
 * "https://wikidocs.net/11":https://wikidocs.net/11
 
+* object, dir(a)
+
 * 연습 문제
 <pre>
 ~$ ./sum.py [ARG1] [ARG2]
