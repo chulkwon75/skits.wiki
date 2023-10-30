@@ -1,5 +1,8 @@
 h1. 준비
 
+* 교재
+** 점프 투 파이썬: "https://wikidocs.net/book/1":https://wikidocs.net/book/1
+
 * 환경 설정
 ** VM NAT->bridge 모드
 ** VM network IP address 확인
