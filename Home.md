@@ -4,6 +4,8 @@ Welcome to the skits wiki!
 
 [[database]]
 
+[[aws]]
+
 [[secrets]]
 
 -----------
