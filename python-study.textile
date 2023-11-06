@@ -31,8 +31,8 @@ h2. 자료형
 
 * 연습 문제
 <pre>
-~$ ./sum.py [ARG1] [ARG2]
-~$ ./sum.py [ARG1] [ARG2] ... [ARGn]
+~$  python sum.py [ARG1] [ARG2]
+~$ python sum.py [ARG1] [ARG2] ... [ARGn]
 ~$ ./sum.py 
 숫자 혹은 "=" 을 입력하세요: 10
 숫자 혹은 "=" 을 입력하세요: 2
