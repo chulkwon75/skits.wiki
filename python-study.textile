@@ -32,6 +32,9 @@ h2. 자료형
 * 연습 문제
 <pre>
 ~$  python sum.py [ARG1] [ARG2]
+~$  python sum.py 3 4
+7
+~$ 
 ~$ python sum.py [ARG1] [ARG2] ... [ARGn]
 ~$ ./sum.py 
 숫자 혹은 "=" 을 입력하세요: 10
