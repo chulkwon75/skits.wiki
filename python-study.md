@@ -64,19 +64,19 @@
   * 전화번호부 내용을 파일 저장 및 로드 기능 구현
 
 
-h1. 참고
+# 참고
 
-h2. python 활용
+## python 활용
 
 * streamlit
-** 검은 화면에 text 말고 예쁘고 멋있는 그림으로!
-** "https://zzsza.github.io/mlops/2021/02/07/python-streamlit-dashboard/":https://zzsza.github.io/mlops/2021/02/07/python-streamlit-dashboard/
-** "https://github.com/MarcSkovMadsen/awesome-streamlit":https://github.com/MarcSkovMadsen/awesome-streamlit
-** "https://streamlit.io/":https://streamlit.io/   "https://docs.streamlit.io/":https://docs.streamlit.io/
+  * 검은 화면에 text 말고 예쁘고 멋있는 그림으로!
+  * [한글간단설명](https://zzsza.github.io/mlops/2021/02/07/python-streamlit-dashboard/)
+  * [예제코드](https://github.com/MarcSkovMadsen/awesome-streamlit)
+  * [streamlit.io](https://streamlit.io/)
 
-h2. aws
+## aws
 
-* "https://aws.amazon.com/ko/":https://aws.amazon.com/ko/
+* [회원가입](https://aws.amazon.com/ko/)
 * chulkwon75.20231030@gmail.com
 
 
