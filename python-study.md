@@ -36,7 +36,10 @@
 ~$  python sum.py [ARG1] [ARG2]
 ~$  python sum.py 3 4
 7
-~$ 
+~$ cat sum.py <== 힌트
+import sys
+print (sys.argv)
+~$
 </pre>
 * 연습문제2
 <pre>
@@ -50,6 +53,13 @@
 숫자 혹은 "=" 을 입력하세요: =
 --------------------------------
 함계는 12 입니다.
+
+~$ cat sum.py <== 힌트
+#!/usr/bin/env python
+
+import sys
+
+~$ 
 </pre>
 
 ## 제어문 
