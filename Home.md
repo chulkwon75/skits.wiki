@@ -6,6 +6,8 @@ Welcome to the skits wiki!
 
 [[database]]
 
+[[AI]]
+
 [[aws]]
 
 [[secrets]]
