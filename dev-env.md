@@ -15,7 +15,6 @@ remote: Compressing objects: 100% (11/11), done.
 remote: Total 20 (delta 3), reused 19 (delta 2), pack-reused 0
 Receiving objects: 100% (20/20), done.
 Resolving deltas: 100% (3/3), done.
-
 wckwon@DESKTOP-2CHFNFI MINGW64 /d/work/private
 </pre>
 
