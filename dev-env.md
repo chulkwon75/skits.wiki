@@ -1,5 +1,5 @@
 * vscode
-  * ctrl+o : 새 work directory 선택
+  * ctrl+k ctrl+o : 새 work directory 선택
 * python
 * git
   * https://git-scm.com/downloads
