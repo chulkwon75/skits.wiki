@@ -1,2 +1,3 @@
 * 청소기
-  * https://m.post.naver.com/viewer/postView.naver?volumeNo=37344616&memberNo=44341742
+  * 팔레토 크로스건: https://blog.naver.com/ups126/223349916370
+
