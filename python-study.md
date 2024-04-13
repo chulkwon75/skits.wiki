@@ -44,6 +44,12 @@ print (sys.argv)
 * 연습문제2
 <pre>
 ~$ python sum.py [ARG1] [ARG2] ... [ARGn]
+(예시)
+~$ python sum.py 1
+합계: 1
+~$ python sum.py 1 2 3
+합계: 6
+~$ 
 </pre>
 * 연습문제3
 <pre>
